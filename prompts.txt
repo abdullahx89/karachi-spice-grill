@@ -1,0 +1,19 @@
+==================================================
+AI CONTENT GENERATION PROMPTS DOCUMENTATION
+Project: Karachi Spice & Grill (Restaurant Portal)
+==================================================
+
+1. Brand Identity Prompt:
+"Generate a catchy restaurant brand name, a short welcoming tagline, and a 2-sentence brand story for an authentic Pakistani BBQ and Desi cuisine restaurant located in Karachi."
+
+2. Section Headings & About Content Prompt:
+"Write clean, engaging website copy for three main sections of a single-page restaurant portal: 'Our Story', 'Signature Menu', and 'Reserve a Table & Contact'. Keep the tone warm and inviting."
+
+3. Product / Menu Descriptions Prompt:
+"Create 4 signature menu items for a Pakistani BBQ restaurant with appetizing 1-sentence descriptions and realistic prices in PKR."
+
+4. Contact Information & Details Prompt:
+"Generate realistic contact details for a restaurant in Karachi, including a street address, phone number, email address, and daily opening hours."
+
+5. Interactive UI & Visual Polish Prompt:
+"Suggest menu filter categories ('All Dishes', 'Charcoal BBQ', 'Karahi & Breads'), a weekend promo banner message, and clean icon-backed UI copy for a modern restaurant landing page."
